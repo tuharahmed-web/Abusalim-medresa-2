@@ -1,0 +1,80 @@
+<resources>
+    <string name="app_name">Abusalim Certificates</string>
+    <string name="studio_title_am">አቡሳሊም ኦንላይን መድረሳ</string>
+    <string name="studio_subtitle">የምስክር ወረቀት ማመንጫ • Certificate Studio</string>
+    <string name="studio_badge">A4 Landscape • 3 ቋንቋ + ዓ.ል.</string>
+
+    <string name="tab_design">ዲዛይን</string>
+    <string name="tab_preview">ቅድመ-ዕይታ</string>
+
+    <string name="section_template">1. የሰርተፍኬት ዲዛይን ይምረጡ</string>
+    <string name="tpl_classic_title">ዲዛይን 1፡ ክላሲክ ክሬም እና ሪባን</string>
+    <string name="tpl_classic_desc">ባለ ወርቅ ፍሬም፣ ፋኖሶች እና የቁርኣን መጻሕፍት</string>
+    <string name="tpl_royal_title">ዲዛይን 2፡ ሮያል አረንጓዴ አርክ</string>
+    <string name="tpl_royal_desc">አረንጓዴ አርክ ራስጌ እና 4 ባለ-አዶ ሳጥኖች</string>
+
+    <string name="section_student">2. የተማሪው/ዋ ስም</string>
+    <string name="field_student_am">ስም በአማርኛ</string>
+    <string name="field_student_am_hint">ለምሳሌ፡ ጡሀር አሕመድ</string>
+    <string name="field_student_ar">ስም በአረብኛ</string>
+    <string name="field_student_ar_hint">طُهَار أَحْمَد</string>
+    <string name="field_student_en">ስም በእንግሊዝኛ</string>
+    <string name="field_student_en_hint">Tuhar Ahmed</string>
+
+    <string name="section_course">3. ኮርስ፣ ቀን (ዓ.ል.) እና ተጨማሪ መረጃ</string>
+    <string name="preset_label">ዝግጁ ኮርስ ምረጥ</string>
+    <string name="field_date_ec">ቀን (ዓ.ል.)</string>
+    <string name="field_date_ec_hint">20/04/2019 ዓ.ል.</string>
+    <string name="btn_today_ec">የዛሬ ቀን</string>
+    <string name="field_gender">ጾታ (ለአረብኛ ዱዓ)</string>
+    <string name="gender_male">ወንድ (له)</string>
+    <string name="gender_female">ሴት (لها)</string>
+    <string name="gender_plural">ብዙ (لهم)</string>
+    <string name="field_cert_no">የመለያ ቁጥር (አማራጭ)</string>
+    <string name="field_cert_no_hint">AOM-2019-001</string>
+    <string name="field_course_am">ኮርስ በአማርኛ</string>
+    <string name="field_course_am_hint">የቁርኣን ንባብ ኮርስ</string>
+    <string name="field_course_ar">ኮርስ በአረብኛ</string>
+    <string name="field_course_ar_hint">دورة تلاوة القرآن الكريم</string>
+    <string name="field_course_en">ኮርስ በእንግሊዝኛ</string>
+    <string name="field_course_en_hint">Quran Recitation Course</string>
+
+    <string name="section_branding">4. ሎጎ እና ማኅተም (Logo &amp; Stamp)</string>
+    <string name="toggle_stamp">ማኅተም (Stamp) አሳይ</string>
+    <string name="btn_pick_logo">ሎጎ ምረጥ</string>
+    <string name="btn_pick_stamp">ማኅተም ምረጥ</string>
+    <string name="btn_reset_logo">ነባሪ ሎጎ</string>
+    <string name="btn_reset_stamp">ነባሪ ማኅተም</string>
+
+    <string name="btn_fill_sample">ናሙና ሙላ</string>
+    <string name="btn_reset_form">ዳግም አስጀምር</string>
+    <string name="btn_export_pdf">PDF አውርድ / አጋራ</string>
+    <string name="btn_export_png">PNG አስቀምጥ</string>
+    <string name="btn_print">አትም (Print)</string>
+    <string name="btn_preview_full">ሙሉ ዕይታ</string>
+    <string name="export_hint">A4 Landscape በከፍተኛ ጥራት ይዘጋጃል፤ ለመላክም ሆነ ለማተም ዝግጁ ነው።</string>
+    <string name="export_saved_pdf">PDF ሰርተፍኬት ተዘጋጅቷል</string>
+    <string name="export_saved_png">PNG ምስል ወደ ማዕከለ-ስዕላት ተቀምጧል</string>
+    <string name="export_failed">መላክ አልተቻለም፡ %1$s</string>
+    <string name="cd_studio_banner">Abusalim Online Madrasa decorative emerald and gold banner</string>
+    <string name="cd_certificate_preview">Live A4 landscape certificate preview</string>
+    <string name="cd_zoom_reset">Reset preview zoom</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_fullscreen">Open full-screen preview</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_share">Share certificate</string>
+    <string name="preview_tip">በሁለት ጣት በማጉላት (Pinch-to-Zoom) በዝርዝር ይመልከቱ።</string>
+    <string name="custom_selected">ተመርጧል</string>
+    <string name="default_emblem">ነባሪ</string>
+    <string name="share_subject">Abusalim Online Madrasa Certificate</string>
+    <string name="print_job_name">Abusalim Certificate - %1$s</string>
+    <string name="preset_quran">ቁርኣን</string>
+    <string name="preset_qaida">ቃዒዳ</string>
+    <string name="preset_tajweed">ተጅዊድ</string>
+    <string name="preset_hifz">ሒፍዝ</string>
+    <string name="preset_kitab">ኪታብ</string>
+    <string name="sample_filled_msg">የናሙና መረጃ ተሞልቷል</string>
+    <string name="form_reset_msg">ቅጹ ዳግም ተጀምሯል</string>
+    <string name="date_updated_msg">የዛሬ ቀን (ዓ.ል.) ገብቷል</string>
+    <string name="exporting_label">በማዘጋጀት ላይ…</string>
+</resources>

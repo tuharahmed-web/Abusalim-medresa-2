@@ -1,0 +1,8 @@
+{
+  "name": "Remix Abusalim Certificates",
+  "description": "Multilingual certificate studio for Abusalim Online Madrasa with Amharic, Arabic, and English support, Ethiopian calendar dates, dual emerald-and-gold templates, custom logo and stamp, and A4 landscape PDF/PNG export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
